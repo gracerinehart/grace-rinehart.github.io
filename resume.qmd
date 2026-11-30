@@ -1,0 +1,6 @@
+---
+title: "Resume"
+page-layout: full
+---
+
+![](Web_Resume.jpg){fig-align="center"}

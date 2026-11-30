@@ -1,0 +1,20 @@
+project:
+  type: website
+
+website:
+  title: "Home"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: resume.qmd
+      - href: projects.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+editor: visual
+

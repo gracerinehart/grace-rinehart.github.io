@@ -1,0 +1,17 @@
+---
+title: Grace Rinehart
+image: headshot.jpeg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 20em
+  links: 
+    - icon: linkedin
+      href: https://www.linkedin.com/in/gracerinehart
+    - icon: github
+      href: https://github.com/gracerinehart
+    - icon: envelope
+      href: mailto:gracerinehart@icloud.com 
+---
+
+I am a graduate student at Colorado State University pursuing a Professional Science Master’s in Climate Adaptation and Risk Management. I bring experience in laboratory settings, strong leadership and time management skills, and a commitment to continuous learning and professional growth. My technical skill set includes proficiency in Microsoft Excel, RStudio, ArcGIS, and various laboratory software applications. I am passionate about advancing sustainability, promoting equitable communities, and developing solutions to environmental challenges.
