@@ -1,19 +1,29 @@
 project:
   type: website
+  resources:
+    - "*.pdf"
 
 website:
-  title: "Home"
+  title: "Grace Rinehart"
+  favicon: suns.png
   navbar:
-    left:
+    right:
       - href: index.qmd
         text: Home
       - href: resume.qmd
       - href: projects.qmd
+      - href: certificates.qmd
+      - href: coursework.qmd
+
+  page-footer:
+    background: light #
+    left: Copyright 2026, Grace Rinehart
+    right: This website is built with Git, GitHub, RStudio, and Quarto
 
 format:
   html:
-    theme: cosmo
-    css: styles.css
+    theme: styles.scss
+    mainfont: Raleway
     toc: true
 
 editor: visual

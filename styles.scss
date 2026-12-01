@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+// Colors
+$lilac: #D3C2CD;
+$grey-blue: #E6F3F8;
+$pistachio: #CBD183;
+$blue: #6777B6;
+$yellow: #EFCE7B;
+$pink: #F7E8EA;
+$green: #658354;
+$dusty-rose: #DCA1A1;
+$dark-blue: #44528D;
+
+// Base document colors
+$navbar-bg: $blue; // navbar
+$navbar-fg: $grey-blue; // navbar foreground elements
+$navbar-hl: $dusty-rose; // highlight color when hovering over navbar links
+$body-bg: $grey-blue; // page background 
+$body-color: $blue; // page text 
+$footer-bg: $blue; // footer 
+$link-color: $dark-blue; // hyperlinks 

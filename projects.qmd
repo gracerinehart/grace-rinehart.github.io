@@ -1,3 +1,24 @@
 ---
 title: "Projects"
+subtitle: "A collection of projects that reflect my academic interests, technical skills, and professional development throughout my undergraduate and graduate studies."
 ---
+
+### [Undergraduate Internship Research Poster](Research-Poster.pdf)
+
+This project served as a culminating component of my undergraduate research requirements, bringing together the knowledge and skills I developed throughout my studies and work at the SOIL Lab. My research focused on evaluating light particulate organic matter (LPOM) as an indicator of soil health in grazed landscapes and examining how grazing intensity and management practices influence soil nutrient dynamics. Through this project, I gained valuable experience in research methods, laboratory procedures, data analysis, and scientific communication.
+
+### [Wise Practices](Wise-Practices-Document.pdf)
+
+This project served as my undergraduate capstone, bringing together the research and analytical skills I developed throughout my studies. My team examined different environmental restoration case studies and interviewed restoration professionals to identify effective strategies for rehabilitating contaminated landscapes. Our findings informed recommendations for the Appalachian Rekindling Project, emphasizing sustainable restoration, biodiversity, Indigenous Knowledges, and community collaboration.
+
+### [International GHG Analysis](International-GHG-Analysis.pdf)
+
+This project examined Iceland’s greenhouse gas emissions, focusing on national emissions trends, major contributing sectors, and climate policy initiatives. Using the Kaya Identity and national emissions data, I analyzed the factors influencing Iceland’s carbon footprint and evaluated strategies for achieving its emissions reduction and carbon neutrality goals. This project strengthened my skills in environmental policy research, data interpretation, and science communication.
+
+### [Policy Brief](Policy-Brief.pdf)
+
+This policy brief explored strategies for addressing drought and water stress in Austin, Texas, through native plant landscaping incentives. I evaluated the environmental benefits of drought-tolerant native species and researched existing incentive programs to develop practical policy recommendations. The project emphasized sustainable landscaping, community engagement, and climate adaptation while strengthening my skills in environmental policy research, scientific writing, and developing solutions to climate-related challenges.
+
+### [Vulnerability Analysis](Vulnerability-Analysis.pdf)
+
+This research project focused on assessing climate vulnerability across the New Orleans–Metairie metropolitan area, with an emphasis on increasing hurricane intensity and coastal flooding. My team evaluated geographic exposure, socioeconomic sensitivity, and adaptive capacity to identify communities most at risk. Our findings highlighted the importance of equitable climate adaptation strategies, resilient infrastructure, and community preparedness in reducing vulnerability to future climate-related hazards. This project strengthened my skills in climate risk assessment, spatial analysis, collaborative research, and science communication.
