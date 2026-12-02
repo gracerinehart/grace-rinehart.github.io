@@ -1,6 +1,6 @@
 ---
 title: "Coursework"
-subtitle: "Relevant coursework from my undergraduate and graduate studies that have expanded my knowledge and technical expertise in a variety of subjects."
+subtitle: "Relevant coursework from my undergraduate and graduate studies that have expanded my knowledge and expertise in a variety of subjects."
 ---
 
 ### Global Climate Change

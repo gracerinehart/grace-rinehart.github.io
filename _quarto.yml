@@ -5,7 +5,7 @@ project:
     - "*.pdf"
 
 website:
-  title: "Grace Rinehart"
+  title: "G R"
   favicon: suns.png
   navbar:
     right:
